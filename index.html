@@ -85,9 +85,9 @@ td input{padding:8px 4px}
 <div id="modal" class="modal hide"><div class="sheet" id="sheet"></div></div>
 <script>
 const URL_API = 'https://script.google.com/macros/s/AKfycbycEBYXnjhXCjwbp6p4kCT3EgtL1MvM7HvJZc0gHlahek0iC7iLBaRWDqGDS0T0LkzVQg/exec';
-
+const OFFICE_IPS = ['197.63.182.108','197.63.183.143'];
 const CHAT_URL = 'https://script.google.com/macros/s/AKfycbxCQ6pI9cOGL-rl8Mv-edEtQ-CmQG6eHUKHlRJtih70OAHkGf14sLgA2DBgO5faoxGQ/exec';
-const OFFICE_IPS = ['197.63.129.137','197.63.183.143'];
+
 const $ = id => document.getElementById(id);
 const val = id => $(id) ? $(id).value.trim() : '';
 let me = null, status = '', chatTimer = null, chatLast = '';
